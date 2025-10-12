@@ -1,0 +1,22 @@
+{
+  "name": "pre-entrega",
+  "version": "1.0.0",
+  "description": "",
+  "type":"module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sebasgon89/nodejs-preentrega.git"
+  },
+  "keywords": [],
+  "author": "Sebastián González",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sebasgon89/nodejs-preentrega/issues"
+  },
+  "homepage": "https://github.com/sebasgon89/nodejs-preentrega#readme"
+}
